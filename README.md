@@ -256,3 +256,4 @@ For support and questions:
 
 **Built with ❤️ for entrepreneurs and startup enthusiasts**
 # StartupIdeaValidator
+# Startup-Ideavalidator
